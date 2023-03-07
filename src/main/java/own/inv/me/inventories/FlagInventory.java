@@ -27,7 +27,7 @@ import java.util.HashMap;
 public class FlagInventory implements Listener {
 
     public static Inventory getInventory(Plot plot) {
-        Inventory inv = Bukkit.createInventory(null, 54, "Plot Flags");
+        Inventory inv = Bukkit.createInventory(null, 54, "§6§lPlot Flags");
         InventoryUtils.setGlassBorder(inv);
 
         ArrayList<Pair<ItemStack, ItemStack>> flagItems = ItemsCfg.getFlagItems(plot);
@@ -52,7 +52,7 @@ public class FlagInventory implements Listener {
     @EventHandler
     public static void onInventoryClick(InventoryClickEvent e) {
         String title = e.getView().getTitle();
-        if (title.equalsIgnoreCase("Plot Flags")) {
+        if (title.equalsIgnoreCase("§6§lPlot Flags")) {
             Player p = (Player) e.getWhoClicked();
             e.setCancelled(true);
             ItemStack item = e.getCurrentItem();
