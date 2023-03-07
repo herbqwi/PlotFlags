@@ -1,0 +1,7 @@
+name: WBFlags
+main: own.inv.me.WBFlagsPlugin
+version: 1.0
+author: inv
+api-version: 1.18
+commands:
+  flags:
