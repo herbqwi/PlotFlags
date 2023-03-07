@@ -1,4 +1,8 @@
+#When leaving a message empty, it won't be sent
+
 Messages:
-  prefix: '&8| &bPERMS &8|&7'
+  prefix: '&8| &bFlags &8|&7'
   command: "%prefix% /Flags"
   no_permission: "%prefix% &cYou don't have enough permissions to do this"
+  no_plot: "%prefix% &cYou should be in a plot to execute this command"
+  flag_updated: "%prefix% &7Flag &b%flag_name% &7has been set to &b%flag_value%!"

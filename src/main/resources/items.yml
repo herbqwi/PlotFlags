@@ -1,0 +1,97 @@
+PvP:
+  Material: IRON_SWORD
+  Name: '&8» &ePvP flag'
+  Lore:
+    - '&7Allows PvP in the plot'
+
+Destroy:
+  Material: DIAMOND_PICKAXE
+  Name: '&8» &eDestroy flag'
+  Lore:
+    - '&7Allows block breaking in the plot'
+
+VehicleInteraction:
+  Material: MINECART
+  Name: '&8» &eVehicle Interaction flag'
+  Lore:
+    - '&7Allows interaction with vehicles in the plot'
+
+VehiclePlace:
+  Material: CHEST_MINECART
+  Name: '&8» &eVehicle Place flag'
+  Lore:
+    - '&7Allows placing vehicles in the plot'
+
+VehicleDestroy:
+  Material: TNT_MINECART
+  Name: '&8» &eVehicle Destroy flag'
+  Lore:
+    - '&7Allows destroying vehicles in the plot'
+
+Interaction:
+  Material: LEVER
+  Name: '&8» &eInteraction flag'
+  Lore:
+    - '&7Allows general interaction in the plot'
+
+Explosions:
+  Material: TNT
+  Name: '&8» &eExplosions flag'
+  Lore:
+    - '&7Allows explosions in the plot'
+
+Place:
+  Material: GRASS_BLOCK
+  Name: '&8» &ePlace flag'
+  Lore:
+    - '&7Allows block placing in the plot'
+
+AnimalInteraction:
+  Material: WHEAT
+  Name: '&8» &eAnimal Interaction flag'
+  Lore:
+    - '&7Allows interaction with animals in the plot'
+
+AnimalAttack:
+  Material: BONE
+  Name: '&8» &eAnimal Attack flag'
+  Lore:
+    - '&7Allows attacking animals in the plot'
+
+MobInteract:
+  Material: SPIDER_EYE
+  Name: '&8» &eMob Interact flag'
+  Lore:
+    - '&7Allows interaction with mobs in the plot'
+
+MobAttack:
+  Material: IRON_SWORD
+  Name: '&8» &eMob Attack flag'
+  Lore:
+    - '&7Allows attacking mobs in the plot'
+
+TamedAnimalsInteract:
+  Material: COOKED_BEEF
+  Name: '&8» &eTamed Animals Interact flag'
+  Lore:
+    - '&7Allows interaction with tamed animals in the plot'
+
+TamedAnimalAttack:
+  Material: ROTTEN_FLESH
+  Name: '&8» &eTamed Animal Attack flag'
+  Lore:
+    - '&7Allows attacking tamed animals in the plot'
+
+Toggle_True:
+  Material: LIME_DYE
+  Name: '&8» &e%flag_name%'
+  Lore:
+    - '&eStatus: &aEnabled'
+    - '&7(Click to disable flag)'
+
+Toggle_False:
+  Material: RED_DYE
+  Name: '&8» &e%flag_name%'
+  Lore:
+    - '&eStatus: &cDisabled'
+    - '&7(Click to enable flag)'

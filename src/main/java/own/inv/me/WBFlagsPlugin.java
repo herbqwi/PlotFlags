@@ -9,6 +9,7 @@ import org.bukkit.command.CommandExecutor;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
 import own.inv.me.commands.FlagsCommand;
+import own.inv.me.inventories.FlagInventory;
 import own.inv.me.utils.config.ConfigManager;
 import own.inv.me.utils.Pair;
 
@@ -32,8 +33,8 @@ public class WBFlagsPlugin extends JavaPlugin implements Listener {
             throw new RuntimeException(e);
         }
 
-        registerEvents(this);
-        registerCommands(new Pair<>(new FlagsCommand(), "flags"));
+        registerEvents(this, new FlagInventory());
+        registerCommands(new Pair<CommandExecutor, String>(new FlagsCommand(), "flags"));
 
         System.out.println(CONSOLE_PREFIX + "Plugin has been enabled!");
     }

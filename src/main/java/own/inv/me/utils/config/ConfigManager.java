@@ -1,5 +1,6 @@
 package own.inv.me.utils.config;
 
+import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.configuration.file.YamlConfiguration;
@@ -94,11 +95,14 @@ public class ConfigManager {
     }
 
     public static ItemStack getItem(String path, Pair<String, String>... replaces) {
-        path = "Items." + path;
 
         String itemName = getText(itemsConfig, path + ".Name", replaces);
         ArrayList<String> itemLore = getList(itemsConfig, path + ".Lore", replaces);
         Material itemMaterial = Material.getMaterial(getText(itemsConfig, path + ".Material"));
+        if (itemMaterial == null) {
+            Bukkit.broadcastMessage("null material: " + getText(itemsConfig, path + ".Material"));
+            itemMaterial = Material.DARK_OAK_TRAPDOOR;
+        }
 
         ItemStack item = new ItemStack(itemMaterial);
         ItemMeta mitem = item.getItemMeta();
